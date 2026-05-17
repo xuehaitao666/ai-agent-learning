@@ -1,0 +1,8 @@
+# 忽略数据集文件
+dl_tutorial/data/*.csv
+dl_tutorial/data/*.downloading
+
+# 忽略常见缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
